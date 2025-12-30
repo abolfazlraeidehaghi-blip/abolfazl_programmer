@@ -1,0 +1,49 @@
+    .btn{
+  background: purple;
+  border: none;
+  padding: 10PX 18PX;
+  border-radius: 8PX;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  font-style: bold;
+  width: 150px;
+  height: 50px;
+  text-align: center;
+  font-size: 100%;
+    position: relative;
+}
+
+.btn::after {
+  content: 'please dont click here';
+  position: absolute;
+  background: blue;
+  padding: 8px 9px;
+  border-radius: 8px;
+  bottom: 150%;
+  left: 10%;
+  transform: translate(-50px);
+  height: 20px;
+  width: 200px;
+  opacity: 0%;
+  transition: all 500ms;
+}
+.btn::after {
+  content: 'please dont click here';
+  position: absolute;
+  background: blue;
+  padding: 8px 9px;
+  border-radius: 8px;
+  bottom: 219%;
+  left: 10%;
+  transform: translate(-50px);
+  height: 20px;
+  width: 200px;
+  opacity: 0%;
+  transition: all 600ms;
+}
+
+.btn:hover::after{
+  opacity: 1;
+  bottom: 200%;
+}
+
+body { margin: 0; height: 100vh; /* کل ارتفاع مرورگر */ display: flex; justify-content: center; /* افقی وسط */ align-items: center; /* عمودی وسط */ background: #f4f4f4; }
